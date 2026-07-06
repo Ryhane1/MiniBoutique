@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "PC Gamer ASUS",
+    "price": 12999,
+    "category": "Informatique",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 2,
+    "name": "MacBook Air",
+    "price": 15999,
+    "category": "Informatique",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 3,
+    "name": "Écran 27 pouces",
+    "price": 2499,
+    "category": "Informatique",
+    "image": "https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 4,
+    "name": "Clavier mécanique RGB",
+    "price": 699,
+    "category": "Accessoires",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 5,
+    "name": "Souris sans fil",
+    "price": 349,
+    "category": "Accessoires",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 6,
+    "name": "Casque Gaming",
+    "price": 899,
+    "category": "Accessoires",
+    "image": "https://images.unsplash.com/photo-1518441902117-f0a5c6f9f6b0?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 7,
+    "name": "iPhone 16",
+    "price": 13999,
+    "category": "Téléphone",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 8,
+    "name": "Samsung Galaxy",
+    "price": 11999,
+    "category": "Téléphone",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 9,
+    "name": "Xiaomi Smartphone",
+    "price": 3499,
+    "category": "Téléphone",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 10,
+    "name": "Apple Watch",
+    "price": 5499,
+    "category": "Montres",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 11,
+    "name": "Samsung Watch",
+    "price": 3999,
+    "category": "Montres",
+    "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 12,
+    "name": "iPad Air",
+    "price": 8999,
+    "category": "Tablettes",
+    "image": "https://images.unsplash.com/photo-1587033411391-5d9e51cce126?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 13,
+    "name": "Samsung Tablet",
+    "price": 7499,
+    "category": "Tablettes",
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 14,
+    "name": "SSD 1TB",
+    "price": 999,
+    "category": "Stockage",
+    "image": "https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=600&q=60"
+  },
+  {
+    "id": 15,
+    "name": "Disque dur externe",
+    "price": 1299,
+    "category": "Stockage",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=60"
+  }
+]
