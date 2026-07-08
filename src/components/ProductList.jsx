@@ -4,104 +4,113 @@ import ProductCard from "./ProductCard";
 import Cart from "./Cart";
 
 export default function ProductList({products} ) {
+    
+  const [cart , setCart] = useState([]);
+  const [category, setCategory] = useState("Tous");
+  const [productList , setProductList] = useState(products);
 
-  const [cart, setCart] = useState([]);
-  const [selectedCategory, setSelectedCategory] = useState("Tous");
-  const [productList, setProductList] = useState(products);
-
-  const filteredProducts =
-  selectedCategory === "Tous"
+  const filterPro =
+    category === "Tous"
     ? productList
-    : productList.filter(
-        (product) => product.category === selectedCategory
-      );
+    : productList.filter((product) =>  product.category=== category);
 
-  const deleteproduct = (product) => {
-    setProductList((prev) => prev.filter((item) => item.id !== product.id));
-  };
+  
+  const deleteprod = (product) => {
+    setProductList((prev)=> prev.filter(
+    (p) => p.id != product.id 
+  ))};
 
-  // ➕ Ajouter au panier 
-  const addToCart = (product, quantity) => {
+  const addCart = (product,quantity) =>{
     setCart((prev) => {
-      const existing = prev.find((p) => p.id === product.id);
-
-      if (existing) {
-        return prev.map((p) =>
-          p.id === product.id
-            ? { ...p, quantity: p.quantity + quantity }
-            : p
-        );
+      const existing = prev.find((p)=> p.id === product.id)
+      if(existing){
+        return prev.map((p)=> p.id === product.id
+        ? {...p, quantity : p.quantity + quantity}
+        : p)
       }
-
-      return [...prev, { ...product, quantity }];
-    });
+      return [... prev, {...product,quantity}]
+    })
   };
 
-  // 🗑️ Supprimer produit
-  const removeFromCart = (id) => {
-    setCart((prev) => prev.filter((item) => item.id !== id));
+  const removeCart = (id) =>{
+    setCart((prev) => prev.filter((item)=> item.id !== id) )
   };
 
-  // 💰 Calcul total
   const getTotal = () => {
-    return cart.reduce(
-      (total, item) => total + item.price * item.quantity,
-      0
-    );
-  };
+    return cart.reduce((total, item)=> total + item.price * item.quantity, 0 );
+  }
+return (
 
-  return (
     <div>
       <h1>Produits</h1>
-        <div className="category">
-        <button
-          className="filter-btn"
-          onClick={() => setSelectedCategory("Tous")}
-        >
-          Tous
-        </button>
-
-        <button
-          className="filter-btn"
-          onClick={() => setSelectedCategory("Informatique")}
-        >
-          Informatique
-        </button>
-
-        <button
-          className="filter-btn"
-          onClick={() => setSelectedCategory("Téléphone")}
-        >
-          Téléphone
-        </button>
-
-        <button
-          className="filter-btn"
-          onClick={() => setSelectedCategory("Accessoires")}
-        >
-          Accessoires
-        </button>
-        </div>
-      <div>
+      <div className="category" >
+          <button 
+          className="btn-filter"
+          onClick={()=> setCategory("Tous")}>
+            Tous
+          </button>
+          <button
+          className="btn-filter"
+          onClick={()=> setCategory("Informatique")}>
+            Informatique
+          </button>
+          <button
+          className="btn-filter"
+          onClick={() => setCategory("Téléphone")}>
+            Téléphone
+          </button>
+          <button
+          className="btn-filter" 
+          onClick={()=> setCategory("Accessoires")}>
+            Accessoires
+          </button>
       </div>
-      <div className="grid">
-        {filteredProducts.map((product) => (
-          <ProductCard
-            key={product.id}
-            product={product}
-            onAdd={addToCart}
-            deleteproduct={deleteproduct}
+      <div className="hero">
+          <div className="grid">
+            {filterPro.map((product)=>
+              <ProductCard 
+              key={product.id}
+              product={product}
+              onAdd={addCart}
+              deleteproduct={deleteprod}/>
+            )}
+          </div>
+          <Cart
+          cart={cart}
+          onRemove={removeCart}
+          total={getTotal()}
           />
-        ))}
-      </div>
-
-      <Cart
-        cart={cart}
-        onRemove={removeFromCart}
-        total={getTotal()}
-      />
+      </div>    
     </div>
-  );
+)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }
 
 

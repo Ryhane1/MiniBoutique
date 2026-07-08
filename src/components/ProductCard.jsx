@@ -2,6 +2,28 @@ import { useState } from "react";
 
 export default function ProductCard({ product, onAdd , deleteproduct }) {
   const [qty, setQty] = useState(1);
+  // const [conf , setconf] = useState("")
+
+  // const confirm = (product)=>{
+  //   conf === "oui"
+  //   ? deleteprod(product)
+  //   :;
+  //   return(
+  //     <button onClick={() => setconf= ("oui")} >oui</button>
+  //   )
+
+  // }
+  const confirm = () => {
+    const ok = window.confirm(
+      `Voulez-vous vraiment supprimer "${product.name}" ?`
+    );
+
+    if (ok) {
+      deleteproduct(product);
+    }
+  };
+
+    
 
   return (
     <div className="card">
@@ -19,7 +41,7 @@ export default function ProductCard({ product, onAdd , deleteproduct }) {
       <button className="add-to-cart-button" onClick={() => onAdd(product, qty)}>
         Ajouter au panier
       </button>
-      <button className="delete" onClick={() => deleteproduct(product)}>
+      <button className="delete" onClick={() => confirm()}>
         🗑️ Supprimer
       </button>
     </div>
