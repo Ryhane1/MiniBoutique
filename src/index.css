@@ -41,7 +41,12 @@
   cursor: pointer;
 }
 
-.hero{
+/* .hero{
+  display: flex;
+  justify-content: space-between;
+} */
+
+.herox{
   display: flex;
   justify-content: space-between;
 }
@@ -53,7 +58,9 @@
   margin: 5px;
   width: 20%;
   height:fit-content;
-  
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
 }
 .cart hr{
   background-color: #000000;
@@ -75,6 +82,12 @@
 .cart button:hover {
   background-color: #cc0000;
   transition: background-color 0.3s ease-in-out;
+}
+.cart-item{
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  padding-bottom: 5px;
+
 }
 
 .grid {

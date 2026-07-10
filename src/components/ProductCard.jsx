@@ -2,17 +2,7 @@ import { useState } from "react";
 
 export default function ProductCard({ product, onAdd , deleteproduct }) {
   const [qty, setQty] = useState(1);
-  // const [conf , setconf] = useState("")
-
-  // const confirm = (product)=>{
-  //   conf === "oui"
-  //   ? deleteprod(product)
-  //   :;
-  //   return(
-  //     <button onClick={() => setconf= ("oui")} >oui</button>
-  //   )
-
-  // }
+ 
   const confirm = () => {
     const ok = window.confirm(
       `Voulez-vous vraiment supprimer "${product.name}" ?`
